@@ -1,0 +1,6 @@
+{
+  "name": "ServiceNow SLA Breach Awareness System",
+  "description": "An interactive enterprise ServiceNow application portal and simulator, featuring a real-time incident workspace, conversational Virtual Agent simulator, executive dashboard, and a comprehensive project documentation library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
